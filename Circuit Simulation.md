@@ -159,3 +159,8 @@ Red is power, blue changes the mode and yellow changes the page or tune.
 ![code 1](https://github.com/t-catzz-g/Cyberdeck/blob/main/Images/10.png)
 
 When the deck is on, the servo swings if it's hot and the buzzer plays in music mode. The bottom row refreshes regularly.
+
+
+## References
+https://www.youtube.com/watch?v=WmmHiOXfQq8&list=PLPkO4DNYk4Z-Jr9Cgx1ra04A7T3qhteCL&index=2
+https://www.youtube.com/watch?v=CZLzelDxyGI&list=PLPkO4DNYk4Z-Jr9Cgx1ra04A7T3qhteCL&index=3
