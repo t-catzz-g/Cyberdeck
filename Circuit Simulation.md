@@ -16,7 +16,7 @@ i)To get started, simply log in to Wokwi. When you first click on the link, the 
 
 
 ii)Then click on the sign in button on the top right:
-![Wokwi log in]([https://github.com/t-catzz-g/Cyberdeck/blob/main/1.png](https://github.com/t-catzz-g/Cyberdeck/blob/main/Images%20of%20the%20circuit%20simulation/1.png))
+![Wokwi log in](https://github.com/t-catzz-g/Cyberdeck/blob/main/Images%20of%20the%20circuit%20simulation/1.png)
 
 
 iii)After logging in, click on "Pi Pico" and then scroll down and select micro python from the list of stater templates:
