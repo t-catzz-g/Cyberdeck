@@ -19,7 +19,7 @@ ii)Then click on the sign in button on the top right:
 ![Wokwi log in](https://github.com/t-catzz-g/Cyberdeck/blob/main/Images/Images%20of%20the%20circuit%20simulation/1.png)
 
 
-iii)After logging in, click on "Pi Pico" and then scroll down and select micro python from the list of stater templates:
+iii)After logging in, click on "Pi Pico" and then scroll down and select micro python from the list of starter templates:
 ![Wokwi starter templates](https://github.com/t-catzz-g/Cyberdeck/blob/main/Images/Images%20of%20the%20circuit%20simulation/3.png)
 
 
