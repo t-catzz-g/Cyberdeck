@@ -162,4 +162,5 @@ When the deck is on, the servo swings if it's hot and the buzzer plays in music 
 ## References
 https://www.youtube.com/watch?v=WmmHiOXfQq8&list=PLPkO4DNYk4Z-Jr9Cgx1ra04A7T3qhteCL&index=2
 https://www.youtube.com/watch?v=CZLzelDxyGI&list=PLPkO4DNYk4Z-Jr9Cgx1ra04A7T3qhteCL&index=3
-I also used platforms such as google('s AI mode) to understand the ports of some circuit components and what some pins in the Pi Pico are used for.
+
+I also used platforms such as google('s AI mode) to understand the function of ports of some circuit components and what some pins in the Pi Pico are used for.
